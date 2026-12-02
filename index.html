@@ -178,7 +178,7 @@
             <main id="main">
                 <p>Choroplether allows the quick creation of <a href="https://www.axismaps.com/guide/univariate/choropleth/" target="_blank">choropleth maps</a> in <a href="https://vega.github.io/vega-lite/" target="_blank">Vega-Lite</a> using your own data. A demonstration showing the <abbr title="Office for National Statistics"><a href="https://www.ons.gov.uk/" target="_blank" aria-label="ONS - Office for National Statistics">ONS</a></abbr> Census 2021 population estimates for local authorities in Greater Manchester has been automatically generated. <a href="documentation.html" target="_blank">The documentation</a> provides further details on using the app, however please note that Choroplether requires a modern browser - it will not work in Internet Explorer.</p>
                 <p class="contentBlock themeBlockLight smallText">
-                    <span style="font-weight: bold">MAP LABELS:</span> New feature available in the Design section! Find out more in the <a href="documentation.html#design" target="_blank">documentation</a>.
+                    <span style="font-weight: bold">UPDATE:</span> Trafford Neighbourhoods now available in the Geography section! Find out more in the <a href="documentation.html#data" target="_blank">documentation</a>.
                 </p><br />
 
                 <div id="layoutContainer">
@@ -223,7 +223,7 @@
                                         <option value="https://www.trafforddatalab.io/spatial_data/msoa/2011/gm_msoa_generalised.geojson">Greater Manchester MSOAs (2011)</option>
                                     </optgroup>
                                     <optgroup label="Miscellaneous">
-                                        <option value="https://www.trafforddatalab.io/spatial_data/council_defined/2023/trafford_localities_generalised_resolution.geojson">Trafford localities (2023)</option>
+                                        <option value="https://www.trafforddatalab.io/spatial_data/council_defined/2026/trafford_neighbourhoods_generalised_resolution.geojson">Trafford Neighbourhoods (2026)</option>
                                     </optgroup>
                                     <option value="other">Other (custom)</option>
                                 </select>
@@ -736,7 +736,7 @@
                     
                     if (hasAreaCode || hasAreaName) {
                         
-                        // Setup the data bindings, we prefer area_code but can use area_name if required (e.g. for Trafford localities)
+                        // Setup the data bindings, we prefer area_code but can use area_name if required (e.g. for Trafford neighbourhoods)
                         if (hasAreaCode) {
                             vegaLiteSpec.transform[0].lookup = "properties.area_code";
                             vegaLiteSpec.transform[0].from.key = "area_code";
